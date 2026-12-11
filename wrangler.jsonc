@@ -6,7 +6,7 @@
   },
   "workers_dev": true,
   // Own address; the workers.dev address above keeps working.
-  "routes": [{ "pattern": "supers-app-turated.tinymatter.org", "custom_domain": true }],
+  "routes": [{ "pattern": "supers-app-turated.tinymatter.app", "custom_domain": true }],
   "preview_urls": true,
   "previews": {}
 }

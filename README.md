@@ -4,7 +4,7 @@ SupersAPPturated is a browser app for teaching how a new phase forms from a supe
 
 | Branch | Address |
 | --- | --- |
-| `main` | https://supers-app-turated.tinymatter.org/ |
+| `main` | https://supers-app-turated.tinymatter.app/ |
 | `dev` | https://dev-supers-app-turated.ipt-apps.workers.dev/ |
 
 The old address, supers-app-turated.netlify.app, forwards to the `main` address.
